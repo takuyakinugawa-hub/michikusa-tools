@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Michikusa Tools — Focused Chrome Extensions &amp; Local Productivity Utilities</title>
+  <meta name="description" content="Michikusa Tools builds privacy-first, single-purpose Chrome extensions for solo practitioners and small web teams." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 52px 20px 44px;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 38px); }
+    .subtitle { max-width: 640px; margin: 0 auto; opacity: 0.92; font-size: 16px; }
+    section { padding: 40px 0; }
+    h2 { margin: 0 0 18px; font-size: 22px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #ccfbf1;
+      color: #115e59;
+      margin-bottom: 10px;
+    }
+    .tag-soon {
+      background: #e2e8f0;
+      color: #475569;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      text-align: center;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 20px 40px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Michikusa Tools</h1>
+      <p class="subtitle">
+        Privacy-first, local-first Chrome extensions designed for independent clinicians, consultants, and small web studios. Zero cloud data collection.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Products</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="tag">Available Now • Free / $39 Pro</span>
+            <h3>CliniMask SOAP</h3>
+            <p>Local Chrome side-panel workspace for physical therapists, chiropractors, and wellness practitioners. Draft SOAP notes &amp; home-care guides with automatic PII masking.</p>
+          </div>
+          <a class="btn" href="./clinimask-soap/">View CliniMask SOAP →</a>
+        </div>
+        <div class="card">
+          <div>
+            <span class="tag tag-soon">Coming Soon</span>
+            <h3>SiteLens GEO</h3>
+            <p>Instant on-page AI Search (GEO) inspector for robots.txt, llms.txt, JSON-LD schema, and client-ready optimization reports.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div>
+            <span class="tag tag-soon">Coming Soon</span>
+            <h3>A11yQA Handover</h3>
+            <p>Pre-launch accessibility &amp; WCAG contrast checker with instant accessible color suggestions and client handover export.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Support &amp; Contact</h2>
+      <div class="card">
+        <p><strong>Publisher:</strong> Michikusa Tools (Takuya Kinugawa)</p>
+        <p><strong>Support Email:</strong> <a href="mailto:takuya.kinugawa@gmail.com">takuya.kinugawa@gmail.com</a></p>
+        <p><strong>Privacy Standard:</strong> Our extensions process user data locally inside Chrome whenever possible and never sell or store customer records on developer servers.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 Michikusa Tools • <a href="./clinimask-soap/privacy_policy.html">CliniMask SOAP Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
