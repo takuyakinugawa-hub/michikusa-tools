@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CliniMask SOAP — Local SOAP Notes &amp; PII Masking Chrome Extension | Michikusa Tools</title>
+  <meta name="description" content="Create physical therapy, chiropractic, and massage SOAP notes plus patient home-care handouts locally in Chrome with automatic PII masking and zero cloud storage." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --border: #e2e8f0;
+      --soft: #f0fdfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+      color: #ffffff;
+      padding: 56px 20px 48px;
+      text-align: center;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+    }
+    .subtitle {
+      max-width: 680px;
+      margin: 0 auto 24px;
+      font-size: 17px;
+      opacity: 0.95;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 15px;
+    }
+    .btn-primary {
+      background: #ffffff;
+      color: var(--accent-dark);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.45);
+    }
+    section {
+      padding: 44px 0;
+    }
+    h2 {
+      font-size: 24px;
+      margin: 0 0 18px;
+      color: var(--text);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--accent);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .price-tag {
+      font-size: 30px;
+      font-weight: 800;
+      color: var(--text);
+      margin: 8px 0 14px;
+    }
+    .price-tag span {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .highlight {
+      border: 2px solid var(--accent);
+      background: var(--soft);
+    }
+    .ja-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px 44px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge">Michikusa Tools • Chrome Extension (Manifest V3)</div>
+      <h1>CliniMask SOAP</h1>
+      <p class="subtitle">
+        Local SOAP note &amp; patient home-care generator with automatic PII masking.
+        Built for solo physical therapists, chiropractors, osteopaths, and massage therapists.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">View Plans ($0 Free / Pro)</a>
+        <a class="btn btn-secondary" href="./privacy_policy.html">Privacy Policy &amp; Terms</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>Why Solo Practitioners Choose CliniMask SOAP</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Click-to-Build SOAP ($0 Offline)</h3>
+          <p>Select body region (Neck/Shoulder, Low Back/Hip, Knee, Ankle/Foot, Full Posture), NRS pain score, and structured S/O/A/P chips. Generate notes instantly with zero API cost.</p>
+        </div>
+        <div class="card">
+          <h3>100% Local PII Masking</h3>
+          <p>Optional AI polish (BYOK: OpenAI, Gemini, or Claude) masks patient names, phone numbers, emails, birthdates, postal codes, and chart IDs locally inside Chrome before any request leaves your device.</p>
+        </div>
+        <div class="card">
+          <h3>Patient Home-Care &amp; A4 Handout</h3>
+          <p>Produce follow-up messages for LINE or email plus a printable A4 7-day self-care tracking handout with safe medical disclaimer wording.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, Transparent Pricing</h2>
+      <div class="pricing-grid">
+        <div class="card">
+          <h3>Free</h3>
+          <div class="price-tag">$0 <span>/ forever</span></div>
+          <ul>
+            <li>Up to 3 local SOAP generations / day</li>
+            <li>Full local PII masking protection</li>
+            <li>Up to 3 custom text snippets</li>
+            <li>Up to 5 BYOK AI polishes / month</li>
+            <li>English &amp; Japanese UI</li>
+          </ul>
+        </div>
+        <div class="card highlight">
+          <h3>Pro Lifetime</h3>
+          <div class="price-tag">$39 <span>/ one-time</span></div>
+          <ul>
+            <li>Unlimited SOAP &amp; home-care generation</li>
+            <li>Patient NRS history &amp; improvement comparison</li>
+            <li>Printable A4 7-day home-care handout</li>
+            <li>Unlimited snippets + JSON export</li>
+            <li>Unlimited BYOK AI polishes</li>
+            <li>One-time payment (up to 3 browser activations per key)</li>
+            <li>License key delivered automatically via Polar.sh</li>
+          </ul>
+          <p style="margin-top: 16px;">
+            <a class="btn" style="background: var(--accent); color: #fff;" href="https://buy.polar.sh/polar_cl_p40IGezYab24tfD0bZNuGAGzJ8hS4AxnLbY903gjN0O" target="_blank" rel="noopener noreferrer">Get Pro Lifetime ($39)</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>日本語のご案内（治療家・整体・セラピスト向け）</h2>
+      <div class="ja-box">
+        <p><strong>CliniMask SOAP</strong> は、電子カルテや予約システムの横（Chromeサイドパネル）で動く、個人情報保護つきSOAPカルテ・患者指導文作成ツールです。</p>
+        <ul>
+          <li><strong>サーバー保存ゼロ</strong>：カルテ内容・患者名・定型文・APIキーはすべてお使いのPC内（<code>chrome.storage.local</code>）にのみ保存されます。</li>
+          <li><strong>無料枠でも安全機能はフル搭載</strong>：クリック式のカルテ生成（1日3回まで）と自動伏字（マスク）機能は無料で利用できます。</li>
+          <li><strong>Pro版（買い切り$39）</strong>：回数無制限、患者ごとのNRS経過比較、A4印刷用セルフケア配布シート、定型文無制限が解放されます。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Support &amp; Refund Policy</h2>
+      <div class="card">
+        <p><strong>Developer / Publisher:</strong> Michikusa Tools</p>
+        <p><strong>Support Email:</strong> <a href="mailto:takuya.kinugawa@gmail.com">takuya.kinugawa@gmail.com</a></p>
+        <p><strong>Refund Policy:</strong> Because CliniMask SOAP offers a full-featured Free tier to test before buying, Pro purchases are refundable within 7 days of purchase if you encounter a technical issue that prevents activation or core usage in Chrome. Email support with your Polar order ID.</p>
+        <p><strong>Disclaimer:</strong> CliniMask SOAP is a documentation productivity utility and is not a medical device, clinical diagnosis tool, or HIPAA-certified EHR.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 Michikusa Tools. All rights reserved. • <a href="./privacy_policy.html">Privacy Policy</a> • Support: takuya.kinugawa@gmail.com</p>
+  </footer>
+</body>
+</html>
